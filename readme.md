@@ -2,7 +2,7 @@
 ```bash
 sudo apt update && sudo apt upgrade -y
 sudo apt install zsh starship zsh-autosuggestions zsh-syntax-highlighting -y
-curl -o ~/.zshrc https://raw.githubusercontent.com/xdustxd/.dotfiles/refs/heads/main/zsh/.zshrc
+curl -o ~/.zshrc https://raw.githubusercontent.com/xdustxd/.dotfiles/refs/heads/main/zsh-linux/.zshrc
 chsh -s $(which zsh)
 zsh
 ```
